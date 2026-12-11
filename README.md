@@ -79,5 +79,3 @@ The model is evaluated with accuracy, precision, recall, F1-score and a confusio
 ## Author
 
 **Chereddy Hemalatha**
-B.Tech CSE (AIML), Tirumala Engineering College
-[LinkedIn](https://www.linkedin.com/in/hemalatha-chereddy-0551452a9/)
